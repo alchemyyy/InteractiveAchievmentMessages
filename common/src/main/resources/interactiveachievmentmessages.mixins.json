@@ -1,0 +1,22 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "none.alchemy.interactiveachievmentmessages.mixin",
+  "refmap": "${mod_id}.refmap.json",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "AdvancementAnnouncementMixin",
+    "PlayerAdvancementsLocalMessageMixin"
+  ],
+  "client": [
+    "AdvancementTabAccessor",
+    "AdvancementsScreenAccessor",
+    "ClientAdvancementsAccessor",
+    "MinecraftTickMixin",
+    "ScreenClickMixin"
+  ],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
